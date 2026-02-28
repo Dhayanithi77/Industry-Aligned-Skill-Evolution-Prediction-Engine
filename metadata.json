@@ -1,0 +1,7 @@
+{
+  "name": "Industry-Aligned Skill Evolution Prediction Engine",
+  "description": "A predictive workforce intelligence platform connecting Students, Colleges, and Enterprises through AI-driven skill forecasting, curriculum alignment, and adaptive learning.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
