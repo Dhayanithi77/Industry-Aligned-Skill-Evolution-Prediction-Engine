@@ -15,7 +15,7 @@ const __dirname = path.dirname(__filename);
 const db = new Database("platform.db");
 
 
-const JWT_SECRET = process.env.JWT_SECRET || "98acedb0efc85b46ba8d173bc049f48251cc32ffc4c5544ca17bfb3a6009d20d0c352bd0e266b45af4d229d26f084ef4f7a39c82decf733ab292beebc5fbe8ac";
+const JWT_SECRET = process.env.JWT_SECRET || "your_jwt_secret_key";
 
 // Initialize Database
 db.exec(`

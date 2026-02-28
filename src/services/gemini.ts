@@ -1,6 +1,6 @@
 import { GoogleGenAI, Type } from "@google/genai";
 
-const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY || "AIzaSyAi59-vISnN9sc1bRRq75Phh2FPXiQBkfg" });
+const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY || "Paste GEMINI_API_KEY" });
 
 const safeJsonParse = (text: string | undefined) => {
   if (!text) return {};
