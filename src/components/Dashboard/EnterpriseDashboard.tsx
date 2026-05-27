@@ -31,7 +31,6 @@ export default function EnterpriseDashboard({ user }: EnterpriseDashboardProps) 
   const regions = [
     { name: "Silicon Valley", lat: 37.7749, lng: -122.4194, demand: 95 },
     { name: "Tiruppur", lat: 11.1154, lng: 77.3546, demand: 90 },
-    { name: "Bangalore", lat: 12.9716, lng: 77.5946, demand: 88 },
     { name: "London", lat: 51.5074, lng: -0.1278, demand: 72 },
     { name: "Berlin", lat: 52.5200, lng: 13.4050, demand: 65 },
     { name: "Singapore", lat: 1.3521, lng: 103.8198, demand: 82 },
